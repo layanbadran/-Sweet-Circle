@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Circle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <nav class="navbar">
+            <a href="#home"><img src="pp.png" alt="Sweet Circle" class="logo" width="150">
+            <span class="Sweet">Sweet Circle</span></a>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="about">About</a></li>  
+                <li><a href="#menu">Menu</a></li>  
+                <li><a href="#testimonials">Testimonials</a></li>  
+                <li><a href="#contact">Contact</a></li>   
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+         <section id="home">
+            <div class="container">
+                <div class="home-content">
+                    <div class="content-text">
+                        <h1>Happiness in a circle</h1>
+                     <p>
+                          qwertyuiop;lkjhgfdsazxcvbnmrterjgj  
+                        </p>
+                     <a href="#" class="btn">Discover More<i class="fa-solid fa-cart-shopping"></i></a>
+                </div>
+                <img src="v.png" alt="donat home" width="400" height="650">
+            </div>
+            </div>
+         </section>
+         <section id="about">
+            <div class="container">
+                <div class="row">
+                    <img src="xx.png" alt="donat">
+                    <div class="about-content">
+                    <h2>The Perfect Treat</h2>
+                    <p>Our donuts are handcrafted daily to be the
+                         perfect companion to your coffee.<br>
+                         Soft, fresh, and bursting with flavor,
+                          every bite is a moment of pure joy
+                        </p>
+                     <div class="item">
+                        <h2>Freshly Baked Quality</h2>
+                        <p>We use only the finest ingredients to bake our
+                             donuts from scratch every morning.<br>
+                             No preservatives, just honest flavors and a
+                              commitment to sweetness you can trust.</p>
+                     </div> 
+                     </div>
+                </div>
+            </div>
+         </section>
+    </main>
+
+</body>
+</html>
+
+
+  #header{
+    position: fixed;
+    background-color: rgb(188, 134, 238);
+    width: 100%;
+    border-bottom: 2px solid rgb(168, 34, 171);
+  }
+  #header .navbar{
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    height: 90px;
+  } 
+  #header .navbar a{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: aliceblue;
+  }
+  #header .navbar .logo{
+    width: 130px;
+    height: auto;
+  }
+  .Sweet{
+    color: aliceblue;
+    font-size: 34px;
+    font-weight: bold;
+  }
+  #header .navbar ul{
+    display: flex;
+    gap: 30px;
+  }
+  #header .navbar ul li{
+    color: rgb(168, 34, 171);
+    font-size:18px ;
+    font-weight: 800;
+    transition: all 0.3s ease;
+  }
+  #header .navbar ul li a:hover{
+    color:rgb(168, 34, 171);
+  }
+  #header .navbar ul li a{
+    text-decoration: none;
+  }
+.container{
+  max-width: 1200px;
+  margin: auto;
+}
+#home{
+  background-color:rgb(188, 134, 238);
+  background-size: 100%;
+}
+#home .home-content{
+  display: grid;
+  grid-template-columns: 1fr 500px;
+  min-width:  100vw;
+  min-height: 100vh;
+  gap:0rem;
+  align-items:center;
+}
+#home  .home-content .content-text h1{
+  font-size: 80px;
+  margin: 20px;
+  line-height: 1.4;
+  color: rgb(168, 34, 171);
+}
+#home .home-content .content-text p{
+  font-size: 18px;
+  line-height: 1.5;
+  color: azure;
+}
+#home .home-content .content-text .btn{
+  display:inline-block;
+  margin-top: 2rem;
+  background-color: rgb(168, 34, 171);
+  color: rgb(255, 255, 255);
+  padding: 10px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+}
+#home .home-content .content-text .btn i{
+  margin-left: 5px;
+  margin-right: 3px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+#home .home-content .content-text .btn:hover{
+  background-color: rgb(207, 32, 149);
+  transition: all 0.3s ease;
+  height: 100%;
+  padding: 20px;
+}
+#home .home-content img{
+  display: block;
+  width: 500px;
+  height: 700px;
+justify-self: end;
+}
+#about{
+  padding: 6rem 0;
+  background-color:  rgb(254, 190, 255);
+}
+#about .row{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap:2rem;
+  align-items: center;
+}
+#about .row .about-content  h2{
+  color:  rgb(207, 32, 149);
+  text-transform: uppercase;
+  font-size: 30px;
+  margin-bottom: 10px; 
+}
+#about .row .about-content  p{
+  color: rgb(168, 34, 171);
+  font-size: 18px;
+}
+#about .row .about-content .item{
+  margin:1rem;
+}
+
+
